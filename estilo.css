@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header img {
+    margin-bottom: 10px;
+    border: 4px solid #fff;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 10px 0 5px;
+    color: #1f3b73;
+}
+
+header h3 {
+    font-weight: normal;
+    color: #555;
+}
+.tablePrecos {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.tablePrecos table {
+    width: 60%;
+    max-width: 600px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+.tablePrecos th, .tablePrecos td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #e2e2e2;
+    font-size: 18px;
+}
+.tablePrecos th {
+    background: #1f3b73;
+    color: white;
+    font-weight: bold;
+}
+.tablePrecos td {
+    background: #fafafa;
+}
+.tablePrecos tr:last-child td {
+    border-bottom: none;
+}
+
+
+section {
+    margin: 30px auto;
+    width: 90%;
+    max-width: 600px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1f3b73;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 2px solid #d3d3d3;
+    border-radius: 8px;
+    transition: 0.2s;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #1f3b73;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #1f3b73;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #294d9d;
+    transform: scale(1.02);
+}
+
+
+#precoServico,
+#valorTroco {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .tablePrecos table {
+        width: 90%;
+    }
+
+    section {
+        width: 95%;
+    }
+}

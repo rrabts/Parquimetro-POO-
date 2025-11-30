@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estacionamento do Betinho</title>
+    <link rel="stylesheet" href="estilo.css">
+    
+</head>
+<body>
+    <header>
+        <img src="logo.png" style="width: 150px; height: auto; border-radius: 100px;"> <br>
+        <h1>Estacionamento do Betinho</h1>
+        <h3>O estacionamento mais tradicional da WEB</h3>
+    </header>
+    <section class="tablePrecos">
+        <table>
+            <tr>
+                <th id="valorTable">Valor</th>
+                <td>R$ 1,00 </td>
+                <td> R$ 1,75 </td>
+                <td> R$ 3,00 </td>
+            
+            </tr>
+            <tr>
+                <th id="tempoTable">Tempo</th>
+                <td>30 min </td>
+                <td> 60 min </td>
+                <td> 120 min(máx.) </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="cadastroUsuario">
+        <label for="nomeUsuario">Nome e Sobrenome</label>
+        <input type="text" id="nomeUsuario" placeholder="Ex.: João Silva"> <br>
+        <label for="placaVeiculo">Placa do Veículo</label>
+        <input type="text" id="placaVeiculo" placeholder="Ex.: RRR123"> <br>
+        <label for="modeloVeiculo">Modelo do Veículo</label>
+        <input type="text" id="modeloVeiculo" placeholder="Ex.: Parati, CB 500"> <br>
+        <label>Tipo do Veículo:</label><br>
+
+        <input type="radio" name="tipoVeiculo" id="tipoCarro" value="Carro" checked>
+        <label for="tipoCarro">Carro</label>
+        <input type="radio" name="tipoVeiculo" id="tipoMoto" value="Moto">
+        <label for="tipoMoto">Moto</label>
+
+        <br><br>
+    </section>
+
+    <section class="calcularTempo">
+        <label for="valorUsuario">Valor pago: </label>
+        <input type="number" id="valorUsuario">
+        <button id="btnTempo" onclick="">Calcule aqui</button>
+        <p id="tempoServico"></p>
+    </section>
+
+    <section class="pagamentoTroco">
+        <button id="btnTroco" onclick="">Seu Troco</button>
+        <p id="valorTroco"></p>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
